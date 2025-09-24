@@ -1,0 +1,4 @@
+operation: "stop"
+project_id: "csr-preprod"
+zone: "asia-southeast1-b"
+instance_name: "xsearch-solr-1"
